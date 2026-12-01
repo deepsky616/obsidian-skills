@@ -29,6 +29,8 @@ Copy the `skills/` directory into your Codex skills path (typically `~/.codex/sk
 
 #### OpenCode
 
+Before cloning, use Git 2.56.1 or later, a patched maintenance release, or a Git package with your OS vendor's [security backport](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/). Clone only from repositories you trust.
+
 Clone the entire repo into the OpenCode skills directory (`~/.opencode/skills/`):
 
 ```sh
